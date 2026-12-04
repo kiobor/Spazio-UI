@@ -1,0 +1,36 @@
+/* Generato da scripts/build-tokens.ts. */
+@theme inline {
+  --color-background: var(--spazio-color-background);
+  --color-surface: var(--spazio-color-surface);
+  --color-muted: var(--spazio-color-muted);
+  --color-foreground: var(--spazio-color-foreground);
+  --color-muted-foreground: var(--spazio-color-muted-foreground);
+  --color-border: var(--spazio-color-border);
+  --color-border-strong: var(--spazio-color-border-strong);
+  --color-primary: var(--spazio-color-primary);
+  --color-primary-hover: var(--spazio-color-primary-hover);
+  --color-primary-foreground: var(--spazio-color-primary-foreground);
+  --color-primary-subtle: var(--spazio-color-primary-subtle);
+  --color-destructive: var(--spazio-color-destructive);
+  --color-destructive-hover: var(--spazio-color-destructive-hover);
+  --color-destructive-foreground: var(--spazio-color-destructive-foreground);
+  --color-destructive-subtle: var(--spazio-color-destructive-subtle);
+  --color-success: var(--spazio-color-success);
+  --color-success-subtle: var(--spazio-color-success-subtle);
+  --color-warning: var(--spazio-color-warning);
+  --color-warning-subtle: var(--spazio-color-warning-subtle);
+  --color-accent: var(--spazio-color-accent);
+  --color-ring: var(--spazio-color-ring);
+  --font-sans: var(--spazio-font-sans);
+  --font-display: var(--spazio-font-display);
+  --font-mono: var(--spazio-font-mono);
+  --radius-sm: var(--spazio-radius-sm);
+  --radius-md: var(--spazio-radius-md);
+  --radius-lg: var(--spazio-radius-lg);
+  --radius-xl: var(--spazio-radius-xl);
+  --radius-full: var(--spazio-radius-full);
+  --shadow-sm: var(--spazio-shadow-sm);
+  --shadow-md: var(--spazio-shadow-md);
+  --shadow-lg: var(--spazio-shadow-lg);
+  --ease-spazio: var(--spazio-ease-spazio);
+}

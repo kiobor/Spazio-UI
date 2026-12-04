@@ -1,0 +1,51 @@
+@import "tailwindcss" source(none);
+@import "../tokens/generated/variables.css";
+@import "../tokens/generated/theme.css";
+@source "../components";
+
+@layer base {
+  /* Un sottoalbero con tema forzato deve ricolorare anche testo e sfondo. */
+  [data-theme] {
+    background-color: var(--spazio-color-background);
+    color: var(--spazio-color-foreground);
+  }
+
+  body {
+    background-color: var(--spazio-color-background);
+    color: var(--spazio-color-foreground);
+    font-family: var(--spazio-font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes scaleIn {
+  from { opacity: 0; transform: translateY(8px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(100%); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* Lo spinner resta animato: è l'unico segnale di attesa. */
+  *:not(.animate-spin),
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (forced-colors: active) {
+  /* I ring sono box-shadow e qui spariscono. */
+  :focus-visible {
+    outline: 2px solid Highlight !important;
+    outline-offset: 2px;
+  }
+}
